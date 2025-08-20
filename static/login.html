@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="sq">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hyrje • Qenani Chat</title>
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="/static/styles.css" />
+  <style>
+    body{display:flex;align-items:center;justify-content:center;height:100vh;}
+    .card{background:#0b0f13;border:1px solid #0f151b;border-radius:14px;padding:28px;min-width:320px;max-width:380px;box-shadow:0 10px 30px rgba(0,0,0,0.45)}
+    .card h1{margin:0 0 6px 0;font-size:22px;color:#cde7ff}
+    .sub{color:#7ba7c9;margin-bottom:16px;font-size:13px}
+    .field{display:flex;flex-direction:column;gap:6px;margin:10px 0}
+    .field input{padding:10px 12px;border-radius:10px;border:1px solid #22303c;background:#0f151b;color:#cde7ff}
+    .row{display:flex;gap:10px}
+    button.primary{padding:10px 14px;border-radius:10px;border:1px solid #1f7ae0;background:#1f7ae0;color:white;cursor:pointer}
+    button.secondary{padding:10px 14px;border-radius:10px;border:1px solid #22303c;background:#0f151b;color:#cde7ff;cursor:pointer}
+    .brand{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+    .brand img{width:36px;height:36px}
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="brand">
+      <img src="/static/icons/logo.png" alt="logo">
+      <div>
+        <h1>Qenani Chat</h1>
+        <div class="sub">Hyr për të vazhduar</div>
+      </div>
+    </div>
+    <div class="field">
+      <label for="username">Përdoruesi</label>
+      <input id="username" placeholder="shkruaj përdoruesin..." autocomplete="username"/>
+    </div>
+    <div class="field">
+      <label for="password">Fjalëkalimi</label>
+      <input id="password" type="password" placeholder="fjalëkalimi" autocomplete="current-password"/>
+    </div>
+    <div class="row">
+      <button id="btnLogin" class="primary">Hyr</button>
+      <button id="btnRegister" class="secondary">Regjistrohu</button>
+    </div>
+    <div id="loginMsg" class="sub"></div>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
